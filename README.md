@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Emre 👋
 
-<!--
-**emreozkantunca/emreozkantunca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at San Francisco State University (Class of 2028)
 
-Here are some ideas to get you started:
+🛩️ Currently building an **AI-powered UAV radar detection system** — a fixed-wing drone with mmWave radar for autonomous human/vehicle/drone detection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 What I'm working on:
+- **UAV AI Radar Detection System** — Fusion 360 airframe design, TI IWR6843 mmWave radar, Python AI pipeline
+- **Rocket Engine Test Stand** — Designing in Fusion 360 for Fog City Rocketry
+- **AI-Powered Robotic Arm** — Building with SFSU AI Club
+- **Life Sized Animatronic** - Building with BitBots Robotics Club
+
+🛠️ Skills: Java, C++, Python, Arduino, Fusion 360, 3D Printing
+
+🏛️ Involved in: BitBots Robotics (Treasurer), Fog City Rocketry, AI Club
+
+📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/emre-ozkan-tunca)
