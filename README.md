@@ -5,6 +5,7 @@
 ## 🛰️ Currently building: Selene
 
 mmWave radar-based UAV system for airspace protection — a fixed-wing aircraft with onboard AI pipeline for autonomous human/vehicle/drone detection. Targeting search-and-rescue, critical infrastructure, and TEKNOFEST 2027.
+
 → [**Selene-Showcase**](https://github.com/emreozkantunca/Selene-Showcase) (system overview, architecture, roadmap)
 
 🔧 What I'm working on:
