@@ -2,7 +2,10 @@
 
 🎓 Computer Science student at San Francisco State University (Class of 2028)
 
-🛩️ Currently building an **AI-powered UAV radar detection system** — a fixed-wing drone with mmWave radar for autonomous human/vehicle/drone detection
+## 🛰️ Currently building: Selene
+
+mmWave radar-based UAV system for airspace protection — a fixed-wing aircraft with onboard AI pipeline for autonomous human/vehicle/drone detection. Targeting search-and-rescue, critical infrastructure, and TEKNOFEST 2027.
+→ [**Selene-Showcase**](https://github.com/emreozkantunca/Selene-Showcase) (system overview, architecture, roadmap)
 
 🔧 What I'm working on:
 - **UAV AI Radar Detection System** — Fusion 360 airframe design, TI IWR6843 mmWave radar, Python AI pipeline
